@@ -1,0 +1,1747 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>INSAF IT &amp; Career — দক্ষ দুহাত তৈরি করি বেকার মুক্ত বাংলাদেশ গড়ি</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Ccircle cx='100' cy='100' r='96' fill='%23ffffff' stroke='%23d4af37' stroke-width='5'/%3E%3Ccircle cx='100' cy='100' r='88' fill='none' stroke='%23065f46' stroke-width='6'/%3E%3Ctext x='100' y='112' text-anchor='middle' font-family='Arial,sans-serif' font-weight='900' font-size='44' fill='%23065f46'%3EINSAF%3C/text%3E%3Ctext x='100' y='138' text-anchor='middle' font-family='Arial,sans-serif' font-weight='800' font-size='15' fill='%23b91c1c'%3EIT INSTITUTE%3C/text%3E%3C/svg%3E" />
+  <style>
+    :root {
+      --primary: #065f46;
+      --primary-dark: #022c22;
+      --primary-light: #10b981;
+      --gold: #eab308;
+      --gold-dark: #ca8a04;
+      --crimson: #dc2626;
+      --bg: #f1f5f9;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Hind Siliguri', 'Plus Jakarta Sans', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+    }
+    /* Executive Compact Header with Arch Emblem & Permanent Logo */
+    .top-utility {
+      background: #022c22;
+      color: #f8fafc;
+      padding: 6px 14px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 13px;
+      border-bottom: 1px solid rgba(234, 179, 8, 0.35);
+    }
+    .lang-pill {
+      display: inline-flex;
+      background: rgba(255,255,255,0.1);
+      border-radius: 999px;
+      padding: 2px;
+      border: 1px solid rgba(255,255,255,0.18);
+    }
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: #e2e8f0;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-weight: 700;
+      cursor: pointer;
+      font-size: 12px;
+      font-family: inherit;
+    }
+    .lang-btn.active { background: var(--gold); color: #022c22; }
+    .auth-buttons { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+    .btn-user-login {
+      background: #10b981;
+      color: #022c22;
+      border: none;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-weight: 700;
+      cursor: pointer;
+      font-size: 12.5px;
+      font-family: inherit;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .btn-admin-login {
+      background: var(--gold);
+      color: #022c22;
+      border: none;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-weight: 700;
+      cursor: pointer;
+      font-size: 12.5px;
+      font-family: inherit;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .hero-header {
+      position: relative;
+      background: linear-gradient(180deg, #cbeaf9 0%, #cbeaf9 52%, #0a682e 52%, #064e24 100%);
+      padding: 12px 16px;
+      border-bottom: 3px solid var(--gold);
+      overflow: hidden;
+    }
+    .hero-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      position: relative;
+      z-index: 2;
+    }
+    .logo-wrap {
+      flex-shrink: 0;
+      width: 78px;
+      height: 78px;
+      border-radius: 50%;
+      background: #fff;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.22);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2px;
+    }
+    .brand-center {
+      flex: 1;
+      min-width: 0;
+      background: rgba(6, 44, 34, 0.88);
+      backdrop-filter: blur(6px);
+      border: 1px solid rgba(234, 179, 8, 0.45);
+      border-radius: 14px;
+      padding: 8px 14px;
+      color: #fff;
+    }
+    .brand-title {
+      font-size: clamp(19px, 3.2vw, 28px);
+      font-weight: 800;
+      line-height: 1.15;
+      color: #ffffff;
+      letter-spacing: -0.3px;
+    }
+    .brand-title span { color: var(--gold); }
+    .brand-sub-gold {
+      color: #fde047;
+      font-weight: 700;
+      font-size: clamp(12.5px, 2vw, 15px);
+      margin-top: 2px;
+    }
+    .brand-sub-white {
+      color: #e2e8f0;
+      font-size: clamp(11.5px, 1.7vw, 13.5px);
+    }
+    .org-emblem-right {
+      flex-shrink: 0;
+      width: 74px;
+      height: 82px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    @media (max-width: 600px) {
+      .logo-wrap { width: 64px; height: 64px; }
+      .org-emblem-right { width: 58px; height: 66px; }
+      .brand-center { padding: 7px 10px; }
+    }
+    /* Notice Ticker */
+    .notice-bar {
+      background: #0f172a;
+      color: #f8fafc;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 6px 14px;
+      font-size: 13px;
+      border-bottom: 1px solid #334155;
+    }
+    .notice-badge {
+      background: var(--crimson);
+      color: #fff;
+      font-weight: 700;
+      padding: 2px 9px;
+      border-radius: 4px;
+      font-size: 12px;
+      white-space: nowrap;
+    }
+    .notice-scroll {
+      flex: 1;
+      overflow: hidden;
+      white-space: nowrap;
+      text-overflow: ellipsis;
+      color: #fde047;
+      font-weight: 600;
+    }
+    /* Navigation Tabs */
+    .nav-tabs {
+      background: #ffffff;
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.05);
+    }
+    .nav-tabs-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+      display: flex;
+      overflow-x: auto;
+      gap: 4px;
+      padding: 6px 12px;
+      scrollbar-width: none;
+    }
+    .nav-tabs-inner::-webkit-scrollbar { display: none; }
+    .tab-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 700;
+      padding: 8px 14px;
+      border-radius: 8px;
+      cursor: pointer;
+      white-space: nowrap;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: 0.18s;
+    }
+    .tab-btn:hover { background: #f1f5f9; color: var(--primary); }
+    .tab-btn.active {
+      background: var(--primary);
+      color: #ffffff;
+    }
+    .badge-count {
+      background: rgba(234, 179, 8, 0.25);
+      color: inherit;
+      font-size: 11px;
+      padding: 1px 6px;
+      border-radius: 999px;
+    }
+    /* Main Container */
+    .container {
+      max-width: 1180px;
+      margin: 14px auto 40px;
+      padding: 0 12px;
+    }
+    /* Compact Director Broadcast Banner */
+    .director-bar {
+      background: linear-gradient(135deg, #064e3b 0%, #022c22 100%);
+      color: #fff;
+      border-radius: 14px;
+      padding: 12px 16px;
+      margin-bottom: 14px;
+      border: 1px solid rgba(234, 179, 8, 0.4);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .director-info {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex: 1;
+      min-width: 240px;
+    }
+    .live-pill {
+      background: var(--crimson);
+      color: #fff;
+      font-size: 11px;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 999px;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      animation: pulse 1.8s infinite;
+    }
+    @keyframes pulse { 0%,100%{opacity:1;} 50%{opacity:0.55;} }
+    .director-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+    .btn {
+      border: none;
+      border-radius: 8px;
+      padding: 8px 14px;
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: 0.16s;
+    }
+    .btn-gold { background: var(--gold); color: #022c22; }
+    .btn-gold:hover { background: #facc15; }
+    .btn-primary { background: var(--primary); color: #fff; }
+    .btn-primary:hover { background: var(--primary-dark); }
+    .btn-outline { background: #fff; color: var(--text); border: 1px solid var(--border); }
+    .btn-danger { background: var(--crimson); color: #fff; }
+    .btn-sm { padding: 5px 10px; font-size: 12.5px; }
+    .video-expand-box {
+      width: 100%;
+      margin-top: 8px;
+      background: rgba(0,0,0,0.35);
+      border-radius: 10px;
+      padding: 12px;
+      border: 1px solid rgba(255,255,255,0.14);
+      display: none;
+    }
+    .video-expand-box.open { display: block; }
+    /* Cards & Forms */
+    .card {
+      background: var(--card);
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      padding: 18px;
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+      margin-bottom: 16px;
+    }
+    .section-title {
+      font-size: 19px;
+      font-weight: 800;
+      color: var(--primary-dark);
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      border-bottom: 2px solid #ecfdf5;
+      padding-bottom: 8px;
+    }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; }
+    .form-group { margin-bottom: 12px; }
+    .form-label { display: block; font-size: 13.5px; font-weight: 700; margin-bottom: 4px; color: #1e293b; }
+    .form-control {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1.5px solid #cbd5e1;
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 14.5px;
+      transition: 0.15s;
+    }
+    .form-control:focus { outline: none; border-color: var(--primary); box-shadow: 0 0 0 3px rgba(6, 95, 70, 0.12); }
+    .fee-banner {
+      background: linear-gradient(135deg, #ecfdf5 0%, #fefce8 100%);
+      border: 1.5px solid #10b981;
+      border-radius: 12px;
+      padding: 12px 14px;
+      margin-bottom: 14px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+    .payment-box {
+      background: #f8fafc;
+      border: 1.5px dashed #065f46;
+      border-radius: 12px;
+      padding: 14px;
+      margin-bottom: 14px;
+    }
+    .pay-numbers {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 8px 0 12px;
+    }
+    .pay-chip {
+      background: #fff;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      padding: 6px 10px;
+      font-size: 13px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .pay-chip.nagad { border-color: #f97316; color: #c2410c; }
+    .pay-chip.bkash { border-color: #ec4899; color: #be185d; }
+    /* Stat Boxes */
+    .stat-card {
+      background: linear-gradient(135deg, #065f46 0%, #022c22 100%);
+      color: #fff;
+      border-radius: 12px;
+      padding: 14px;
+      border-bottom: 3px solid var(--gold);
+    }
+    .stat-card.gold { background: linear-gradient(135deg, #b45309 0%, #78350f 100%); }
+    .stat-card.blue { background: linear-gradient(135deg, #1d4ed8 0%, #1e3a8a 100%); }
+    .stat-card.red { background: linear-gradient(135deg, #b91c1c 0%, #7f1d1d 100%); }
+    .stat-label { font-size: 12.5px; opacity: 0.9; }
+    .stat-val { font-size: 22px; font-weight: 800; margin-top: 2px; color: #fef08a; }
+    /* Income Chart Cards */
+    .chart-box {
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1.5px solid #cbd5e1;
+      background: #fff;
+    }
+    .chart-head {
+      background: #0f172a;
+      color: #fde047;
+      font-weight: 800;
+      text-align: center;
+      padding: 9px;
+      font-size: 15px;
+      border-bottom: 2px solid var(--gold);
+    }
+    .chart-sub {
+      background: #dc2626;
+      color: #fff;
+      font-size: 12px;
+      font-weight: 700;
+      text-align: center;
+      padding: 5px;
+    }
+    .chart-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    .chart-table th { background: #1e293b; color: #fde047; padding: 7px; border: 1px solid #334155; }
+    .chart-table td { padding: 7px 9px; border: 1px solid #e2e8f0; font-weight: 700; text-align: center; }
+    .chart-table tr.active-rank { background: #fef9c3; outline: 2px solid #eab308; }
+    .chart-table tr.bc-row { background: #065f46; color: #fef08a; }
+    /* Tables */
+    .table-wrap { overflow-x: auto; }
+    table.data-table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+    table.data-table th { background: #f1f5f9; color: #0f172a; font-weight: 700; text-align: left; padding: 9px 10px; border-bottom: 2px solid #cbd5e1; }
+    table.data-table td { padding: 8px 10px; border-bottom: 1px solid #e2e8f0; }
+    .pill { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 11.5px; font-weight: 700; }
+    .pill-green { background: #dcfce7; color: #166534; }
+    .pill-amber { background: #fef3c7; color: #92400e; }
+    .pill-red { background: #fee2e2; color: #991b1b; }
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(2, 6, 23, 0.72);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 100;
+      padding: 14px;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal-card {
+      background: #fff;
+      border-radius: 16px;
+      max-width: 460px;
+      width: 100%;
+      padding: 20px;
+      max-height: 90vh;
+      overflow-y: auto;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.35);
+      border-top: 4px solid var(--primary);
+    }
+    .tab-pane { display: none; }
+    .tab-pane.active { display: block; }
+    .admin-subtab { display: none; }
+    .admin-subtab.active { display: block; }
+    .gallery-img {
+      width: 100%;
+      height: 175px;
+      object-fit: cover;
+      border-radius: 10px;
+      cursor: pointer;
+      border: 1px solid var(--border);
+    }
+    footer {
+      background: #022c22;
+      color: #cbd5e1;
+      padding: 22px 14px;
+      margin-top: 30px;
+      border-top: 3px solid var(--gold);
+      font-size: 13.5px;
+    }
+    @media print {
+      .no-print { display: none !important; }
+      body { background: #fff; }
+      .modal-backdrop { position: static; background: none; display: block !important; }
+      .modal-card { box-shadow: none; border: 2px solid #000; max-width: 100%; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Utility Bar -->
+  <div class="top-utility no-print">
+    <div style="display:flex;align-items:center;gap:8px;">
+      <div class="lang-pill">
+        <button class="lang-btn active" id="btnLangBn" onclick="setLang('bn')">বাংলা</button>
+        <button class="lang-btn" id="btnLangEn" onclick="setLang('en')">EN</button>
+      </div>
+      <span id="sessionIndicator" style="font-size:12px;color:#fde047;font-weight:700;"></span>
+    </div>
+    <div class="auth-buttons">
+      <button class="btn-user-login" onclick="openModal('userLoginModal')">👤 <span data-bn="ইউজার লগইন" data-en="User Login">ইউজার লগইন</span></button>
+      <button class="btn-admin-login" onclick="openModal('adminLoginModal')">🛡️ <span data-bn="এডমিন লগইন" data-en="Admin Login">এডমিন লগইন</span></button>
+    </div>
+  </div>
+
+  <!-- Executive Compact Header with Permanent Islamic INSAF IT Logo & Arch Emblem -->
+  <header class="hero-header no-print">
+    <div class="hero-inner">
+      <!-- Permanent Islamic Green & Gold INSAF IT INSTITUTE Logo -->
+      <div class="logo-wrap" title="INSAF IT INSTITUTE — জ্ঞান • দক্ষতা • সফলতা">
+        <svg viewBox="0 0 240 240" width="74" height="74" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="goldRim" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#fde047"/>
+              <stop offset="50%" stop-color="#ca8a04"/>
+              <stop offset="100%" stop-color="#fef08a"/>
+            </linearGradient>
+            <linearGradient id="emeraldGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#15803d"/>
+              <stop offset="100%" stop-color="#052e16"/>
+            </linearGradient>
+          </defs>
+          <circle cx="120" cy="120" r="115" fill="#ffffff" stroke="url(#goldRim)" stroke-width="6"/>
+          <circle cx="120" cy="120" r="106" fill="none" stroke="#065f46" stroke-width="4"/>
+          <!-- Top Islamic Arch & Mosque Silhouette -->
+          <path d="M24,95 A98,98 0 0,1 216,95 L202,102 Q120,55 38,102 Z" fill="url(#emeraldGrad)"/>
+          <circle cx="120" cy="24" r="6" fill="#fde047"/>
+          <circle cx="122" cy="23" r="5" fill="#065f46"/>
+          <!-- Mosque Domes -->
+          <path d="M96,62 Q120,30 144,62 Z" fill="#15803d"/>
+          <path d="M74,68 Q86,48 98,68 Z" fill="#166534"/>
+          <path d="M142,68 Q154,48 166,68 Z" fill="#166534"/>
+          <!-- Hanging Golden Lanterns -->
+          <line x1="42" y1="72" x2="42" y2="92" stroke="#ca8a04" stroke-width="2"/>
+          <rect x="36" y="92" width="12" height="18" rx="4" fill="#eab308" stroke="#854d0e" stroke-width="1.5"/>
+          <line x1="198" y1="72" x2="198" y2="92" stroke="#ca8a04" stroke-width="2"/>
+          <rect x="192" y="92" width="12" height="18" rx="4" fill="#eab308" stroke="#854d0e" stroke-width="1.5"/>
+          <!-- Classroom & Computer Badge -->
+          <circle cx="120" cy="76" r="24" fill="#ffffff" stroke="#15803d" stroke-width="2.5"/>
+          <rect x="108" y="62" width="24" height="15" rx="2" fill="none" stroke="#1e3a8a" stroke-width="2"/>
+          <circle cx="114" cy="82" r="2.2" fill="#1e3a8a"/>
+          <circle cx="120" cy="82" r="2.2" fill="#1e3a8a"/>
+          <circle cx="126" cy="82" r="2.2" fill="#1e3a8a"/>
+          <rect x="108" y="88" width="24" height="4" rx="1" fill="#1e3a8a"/>
+          <!-- Bold INSAF Typography -->
+          <text x="120" y="135" text-anchor="middle" font-family="Arial Black, Impact, sans-serif" font-weight="900" font-size="45" fill="#065f46" letter-spacing="1">INS<tspan fill="#dc2626">A</tspan>F</text>
+          <path d="M126,134 Q152,115 178,108 Q154,122 130,136 Z" fill="#16a34a"/>
+          <!-- IT INSTITUTE -->
+          <line x1="28" y1="150" x2="54" y2="150" stroke="#15803d" stroke-width="3"/>
+          <text x="120" y="156" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="16.5" fill="#052e16" letter-spacing="1">IT INSTITUTE</text>
+          <line x1="186" y1="150" x2="212" y2="150" stroke="#15803d" stroke-width="3"/>
+          <!-- Open Book & Sunburst -->
+          <path d="M88,176 Q104,168 120,178 Q136,168 152,176 L152,188 Q136,180 120,189 Q104,180 88,188 Z" fill="#15803d"/>
+          <path d="M108,169 L120,160 L132,169" fill="none" stroke="#eab308" stroke-width="2.5"/>
+          <!-- Bottom Ribbon: জ্ঞান • দক্ষতা • সফলতা -->
+          <path d="M36,182 Q120,214 204,182 L194,202 Q120,230 46,202 Z" fill="#065f46" stroke="#eab308" stroke-width="2"/>
+          <text x="120" y="206" text-anchor="middle" font-family="'Hind Siliguri', sans-serif" font-weight="700" font-size="13.5" fill="#ffffff">জ্ঞান • দক্ষতা • সফলতা</text>
+        </svg>
+      </div>
+
+      <!-- Company Name & Mission -->
+      <div class="brand-center">
+        <div class="brand-title">INSAF <span>IT &amp; Career</span></div>
+        <div class="brand-sub-gold" data-bn="দক্ষ দুহাত তৈরি করি বেকার মুক্ত বাংলাদেশ গড়ি।" data-en="Building Skilled Hands for an Unemployment-Free Bangladesh.">দক্ষ দুহাত তৈরি করি বেকার মুক্ত বাংলাদেশ গড়ি।</div>
+        <div class="brand-sub-white" data-bn="দক্ষতা প্রশিক্ষণের মাধ্যমে তাগলীবে দ্বীনের মেহনত পৌঁছে যাক সারা বাংলাদেশ।" data-en="Spreading the mission of Deen across Bangladesh through practical skill training.">দক্ষতা প্রশিক্ষণের মাধ্যমে তাগলীবে দ্বীনের মেহনত পৌঁছে যাক সারা বাংলাদেশ।</div>
+      </div>
+
+      <!-- Clean Organizational Arch & Crossed Flags Emblem (No Text) -->
+      <div class="org-emblem-right" title="Organizational Emblem">
+        <svg viewBox="0 0 140 160" width="68" height="78" xmlns="http://www.w3.org/2000/svg">
+          <path d="M12,148 L12,68 Q12,24 70,8 Q128,24 128,68 L128,148 Z" fill="#e0f2fe" stroke="#0284c7" stroke-width="6"/>
+          <rect x="15" y="124" width="110" height="21" fill="#0a682e"/>
+          <!-- Raised Index Finger -->
+          <path d="M64,62 L64,40 A4,4 0 0,1 72,40 L72,62 L78,62 L78,76 L60,76 L60,62 Z" fill="#0c4a6e"/>
+          <!-- Crossed Flagpoles -->
+          <line x1="36" y1="46" x2="98" y2="118" stroke="#0a682e" stroke-width="3"/>
+          <line x1="104" y1="46" x2="42" y2="118" stroke="#0284c7" stroke-width="3"/>
+          <!-- Left Green Flag with Red Circle -->
+          <path d="M38,50 Q22,64 26,84 Q42,76 54,68 Z" fill="#0a682e"/>
+          <circle cx="38" cy="67" r="6" fill="#dc2626"/>
+          <!-- Right Sky Flag with Green Circle -->
+          <path d="M102,50 Q118,64 114,84 Q98,76 86,68 Z" fill="#38bdf8"/>
+          <circle cx="102" cy="67" r="6" fill="#0a682e"/>
+        </svg>
+      </div>
+    </div>
+  </header>
+
+  <!-- Urgent Notice Ticker -->
+  <div class="notice-bar no-print">
+    <span class="notice-badge" data-bn="জরুরি নোটিশ" data-en="NOTICE">জরুরি নোটিশ</span>
+    <div class="notice-scroll" id="tickerText">নতুন ব্যাচে ভর্তি চলছে! ভর্তি ফি ১,০০০/- মাত্র (নগদ পার্সোনাল: 01838446472 | বিকাশ পার্সোনাল: 01978446472) এবং কোর্স ফি ৪,০০০/- টাকা।</div>
+    <button class="btn btn-gold btn-sm" onclick="switchTab('libraryTab')">📚 <span data-bn="লাইব্রেরী" data-en="Library">লাইব্রেরী</span></button>
+  </div>
+
+  <!-- Main Navigation Tabs -->
+  <nav class="nav-tabs no-print">
+    <div class="nav-tabs-inner">
+      <button class="tab-btn active" data-tab="admissionTab" onclick="switchTab('admissionTab')">📝 <span data-bn="ভর্তি ফরম" data-en="Admission">ভর্তি ফরম</span></button>
+      <button class="tab-btn" data-tab="coursesTab" onclick="switchTab('coursesTab')">🎓 <span data-bn="কোর্সসমূহ (৭টি)" data-en="Courses (7)">কোর্সসমূহ (৭টি)</span></button>
+      <button class="tab-btn" data-tab="libraryTab" onclick="switchTab('libraryTab')">📚 <span data-bn="লাইব্রেরী" data-en="Library">লাইব্রেরী</span> <span class="badge-count" id="libCountBadge">6</span></button>
+      <button class="tab-btn" data-tab="galleryTab" onclick="switchTab('galleryTab')">🖼️ <span data-bn="ফটো গ্যালারী" data-en="Gallery">ফটো গ্যালারী</span></button>
+      <button class="tab-btn" data-tab="userDashTab" onclick="switchTab('userDashTab')">💼 <span data-bn="ড্যাশবোর্ড ও ওয়ালেট" data-en="Wallet &amp; Chart">ড্যাশবোর্ড ও ওয়ালেট</span></button>
+      <button class="tab-btn" data-tab="adminTab" onclick="switchTab('adminTab')">🛡️ <span data-bn="এডমিন প্যানেল" data-en="Admin Panel">এডমিন প্যানেল</span></button>
+    </div>
+  </nav>
+
+  <main class="container">
+    <!-- Compact Director Video & Voiceover Bar -->
+    <section class="director-bar no-print">
+      <div class="director-info">
+        <div>
+          <span class="live-pill">● LIVE MESSAGE</span>
+          <strong style="margin-left:6px;font-size:15px;" data-bn="পরিচালকের বিশেষ ভিডিও বার্তা — INSAF IT &amp; Career" data-en="Director's Video Message — INSAF IT &amp; Career">পরিচালকের বিশেষ ভিডিও বার্তা — INSAF IT &amp; Career</strong>
+          <div style="font-size:12.5px;color:#fde047;" id="directorSubText">আসসালামু আলাইকুম। দক্ষতা প্রশিক্ষণ ও হালাল কর্মসংস্থানের মাধ্যমে বেকারমুক্ত বাংলাদেশ গড়তে আপনাকে স্বাগতম।</div>
+        </div>
+      </div>
+      <div class="director-actions">
+        <button class="btn btn-gold btn-sm" onclick="playDirectorMessage()">🔊 <span data-bn="বার্তা শুনুন ও দেখুন" data-en="Watch &amp; Listen">বার্তা শুনুন ও দেখুন</span></button>
+        <button class="btn btn-outline btn-sm" onclick="stopDirectorMessage()">⏹ <span data-bn="বন্ধ করুন" data-en="Stop">বন্ধ করুন</span></button>
+      </div>
+      <div class="video-expand-box" id="directorVideoBox">
+        <div id="directorMediaContainer" style="text-align:center;padding:10px;">
+          <div style="font-size:15px;font-weight:700;color:#fde047;margin-bottom:6px;">🎙️ পরিচালক: ইঞ্জিনিয়ার আমিরুল ওয়াহেদ — ইনসাফ আইটি ইনস্টিটিউট</div>
+          <p id="directorSpeechScript" style="font-size:14px;color:#f8fafc;max-width:760px;margin:0 auto;">
+            আসসালামু আলাইকুম ওয়া রহমাতুল্লাহ। ইনসাফ আইটি এন্ড ক্যারিয়ার-এ আপনাকে স্বাগতম। আমাদের লক্ষ্য—দক্ষ দুহাত তৈরি করি বেকার মুক্ত বাংলাদেশ গড়ি। মাত্র ১,০০০ টাকা ভর্তি ফি দিয়ে আমাদের ৭টি আধুনিক প্রশিক্ষণ কোর্সে যুক্ত হয়ে আপনি নিজে স্বাবলম্বী হতে পারবেন এবং রেফারেল ও দায়িত্বশীলতার মাধ্যমে দৈনিক ও মাসিক সম্মানজনক আয় করতে পারবেন।
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 1: ADMISSION FORM -->
+    <section id="admissionTab" class="tab-pane active">
+      <div class="card">
+        <div class="section-title">
+          <span>📝 <span data-bn="অনলাইন সদস্য ও প্রশিক্ষণ ভর্তি ফরম" data-en="Online Member &amp; Training Admission Form">অনলাইন সদস্য ও প্রশিক্ষণ ভর্তি ফরম</span></span>
+          <span class="pill pill-red" data-bn="* রেফারেল আইডি বাধ্যতামূলক" data-en="* Referral ID Mandatory">* রেফারেল আইডি বাধ্যতামূলক</span>
+        </div>
+
+        <div class="fee-banner">
+          <div>
+            <div style="font-weight:800;color:#065f46;font-size:16px;">💳 ভর্তি ফি: ১,০০০/- মাত্র | কোর্স ফি: ৪,০০০/- টাকা</div>
+            <div style="font-size:13px;color:#334155;">ভর্তির সময় ১,০০০/- টাকা নগদ, বিকাশ বা রকেটে পরিশোধ করে TrxID দিন।</div>
+          </div>
+          <div class="pay-numbers" style="margin:0;">
+            <span class="pay-chip nagad">নগদ পার্সোনাল: <strong id="dispNagad">01838446472</strong> <button type="button" class="btn btn-sm btn-outline" onclick="copyText('01838446472')">কপি</button></span>
+            <span class="pay-chip bkash">বিকাশ পার্সোনাল: <strong id="dispBkash">01978446472</strong> <button type="button" class="btn btn-sm btn-outline" onclick="copyText('01978446472')">কপি</button></span>
+          </div>
+        </div>
+
+        <form id="admissionForm" onsubmit="handleAdmissionSubmit(event)">
+          <div class="grid-2">
+            <div class="form-group">
+              <label class="form-label">রেফারেল আইডি (Referral ID) <span style="color:#dc2626;">* বাধ্যতামূলক</span></label>
+              <input type="text" id="admRefId" class="form-control" placeholder="যেমন: INSFYFS" required oninput="validateRefPreview()" />
+              <small id="refStatusMsg" style="font-weight:700;display:block;margin-top:3px;"></small>
+            </div>
+            <div class="form-group">
+              <label class="form-label">প্রশিক্ষণ কোর্স নির্বাচন করুন <span style="color:#dc2626;">*</span></label>
+              <select id="admCourse" class="form-control" required></select>
+            </div>
+            <div class="form-group">
+              <label class="form-label">আবেদনকারীর পূর্ণ নাম <span style="color:#dc2626;">*</span></label>
+              <input type="text" id="admName" class="form-control" placeholder="আপনার পূর্ণ নাম লিখুন" required />
+            </div>
+            <div class="form-group">
+              <label class="form-label">পিতার নাম <span style="color:#dc2626;">*</span></label>
+              <input type="text" id="admFather" class="form-control" placeholder="পিতার নাম লিখুন" required />
+            </div>
+            <div class="form-group">
+              <label class="form-label">মোবাইল নাম্বার (লগইন ইউজার আইডি হবে) <span style="color:#dc2626;">*</span></label>
+              <input type="tel" id="admMobile" class="form-control" placeholder="01XXXXXXXXX" required />
+            </div>
+            <div class="form-group">
+              <label class="form-label">লগইন পাসওয়ার্ড সেট করুন <span style="color:#dc2626;">*</span></label>
+              <input type="text" id="admPassword" class="form-control" value="123456" placeholder="কমপক্ষে ৪ ডিজিট পাসওয়ার্ড" required />
+            </div>
+            <div class="form-group">
+              <label class="form-label">বয়স (Age) <span style="color:#dc2626;">*</span></label>
+              <input type="number" id="admAge" class="form-control" min="12" max="75" placeholder="যেমন: ২২" required />
+            </div>
+            <div class="form-group">
+              <label class="form-label">বর্তমান পেশা (Profession) <span style="color:#dc2626;">*</span></label>
+              <select id="admProfession" class="form-control" required>
+                <option value="ছাত্র / ছাত্রী">ছাত্র / ছাত্রী (Student)</option>
+                <option value="বেকার / চাকরি প্রত্যাশী">বেকার / চাকরি প্রত্যাশী</option>
+                <option value="শিক্ষক / ইমাম / আলেম">শিক্ষক / ইমাম / আলেম</option>
+                <option value="ব্যবসায়ী / উদ্যোক্তা">ব্যবসায়ী / উদ্যোক্তা</option>
+                <option value="চাকরিজীবী">চাকরিজীবী</option>
+                <option value="অন্যান্য">অন্যান্য</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">পূর্ণ ঠিকানা (গ্রাম/মহল্লা, উপজেলা, জেলা) <span style="color:#dc2626;">*</span></label>
+            <input type="text" id="admAddress" class="form-control" placeholder="যেমন: আমিরাবাদ, লোহাগাড়া, চট্টগ্রাম" required />
+          </div>
+
+          <!-- Payment Gateway Section -->
+          <div class="payment-box">
+            <div style="font-weight:800;color:#065f46;margin-bottom:8px;">📲 ভর্তি ফি ১,০০০/- টাকা পেমেন্ট তথ্য (নগদ / বিকাশ / রকেট)</div>
+            <div class="grid-3">
+              <div class="form-group" style="margin-bottom:0;">
+                <label class="form-label">পেমেন্ট মাধ্যম *</label>
+                <select id="admPayMethod" class="form-control" onchange="updatePayReceiverHint()" required>
+                  <option value="Nagad">নগদ (Nagad Personal - 01838446472)</option>
+                  <option value="bKash">বিকাশ (bKash Personal - 01978446472)</option>
+                  <option value="Rocket">রকেট (Rocket - 01838446472)</option>
+                </select>
+              </div>
+              <div class="form-group" style="margin-bottom:0;">
+                <label class="form-label">যে নাম্বার থেকে টাকা পাঠিয়েছেন *</label>
+                <input type="tel" id="admSenderNo" class="form-control" placeholder="01XXXXXXXXX" required />
+              </div>
+              <div class="form-group" style="margin-bottom:0;">
+                <label class="form-label">Transaction ID (TrxID) *</label>
+                <input type="text" id="admTrxId" class="form-control" placeholder="যেমন: 9H7K2L8P" required />
+              </div>
+            </div>
+            <div id="payReceiverHint" style="margin-top:8px;font-size:13px;font-weight:700;color:#c2410c;">
+              👉 নগদ পার্সোনাল নাম্বার 01838446472 -এ ১,০০০/- টাকা Send Money করে TrxID দিন।
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width:100%;padding:12px;font-size:16px;">
+            ✅ ভর্তি নিশ্চিত করুন ও অফিশিয়াল রসিদ সংগ্রহ করুন
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- TAB 2: COURSES (7 COURSES) -->
+    <section id="coursesTab" class="tab-pane">
+      <div class="card">
+        <div class="section-title">
+          <span>🎓 আমাদের প্রশিক্ষণ কোর্সসমূহ (কোর্স ফি: ৪,০০০/- | ভর্তি ফি: ১,০০০/-)</span>
+        </div>
+        <div class="grid-3" id="coursesGrid"></div>
+      </div>
+    </section>
+
+    <!-- TAB 3: DIGITAL LIBRARY -->
+    <section id="libraryTab" class="tab-pane">
+      <div class="card">
+        <div class="section-title">
+          <span>📚 ডিজিটাল লাইব্রেরী — গুরুত্বপূর্ণ বই ও প্রশিক্ষণ গাইড</span>
+          <input type="text" id="libSearch" class="form-control" style="max-width:260px;" placeholder="🔍 বই খুঁজুন..." oninput="renderLibrary()" />
+        </div>
+        <div class="grid-3" id="libraryGrid"></div>
+      </div>
+    </section>
+
+    <!-- TAB 4: PHOTO GALLERY -->
+    <section id="galleryTab" class="tab-pane">
+      <div class="card">
+        <div class="section-title">
+          <span>🖼️ প্রতিষ্ঠানের ফটো গ্যালারী — INSAF IT &amp; Career</span>
+        </div>
+        <div class="grid-3" id="galleryGrid"></div>
+      </div>
+    </section>
+
+    <!-- TAB 5: USER DASHBOARD, WALLET & INCOME CHARTS -->
+    <section id="userDashTab" class="tab-pane">
+      <!-- Shown when logged out -->
+      <div id="userLoggedOutBox" class="card" style="max-width:480px;margin:10px auto;">
+        <div class="section-title"><span>👤 সদস্য লগইন (User Dashboard &amp; Wallet)</span></div>
+        <p style="font-size:13.5px;color:#475569;margin-bottom:12px;">আপনার দৈনিক ও মাসিক ইনকাম, রেফারেল টিম, বিকাশ/নগদ/রকেট ওয়ালেট এবং ইনকাম চার্ট দেখতে মোবাইল নাম্বার ও পাসওয়ার্ড দিয়ে লগইন করুন।</p>
+        <div class="form-group">
+          <label class="form-label">মোবাইল নাম্বার</label>
+          <input type="tel" id="inlineUserPhone" class="form-control" placeholder="01711223344" />
+        </div>
+        <div class="form-group">
+          <label class="form-label">পাসওয়ার্ড</label>
+          <input type="password" id="inlineUserPass" class="form-control" placeholder="123456" />
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <button class="btn btn-primary" style="flex:1;" onclick="loginUserInline()">লগইন করুন</button>
+          <button class="btn btn-gold" onclick="quickDemoUser()">⚡ ডেমো ইউজার প্রবেশ</button>
+        </div>
+      </div>
+
+      <!-- Shown when logged in -->
+      <div id="userLoggedInBox" style="display:none;">
+        <div class="card">
+          <div class="section-title">
+            <div>
+              <span>👋 স্বাগতম, <span id="uNameDisp">সদস্য</span></span>
+              <span class="pill pill-green" id="uRankBadge" style="margin-left:6px;">MO</span>
+            </div>
+            <button class="btn btn-danger btn-sm" onclick="logoutUser()">লগআউট</button>
+          </div>
+
+          <div style="background:#f8fafc;border:1px solid #cbd5e1;border-radius:10px;padding:10px 12px;margin-bottom:14px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;">
+            <div>
+              <strong>আপনার মেম্বার/রেফারেল আইডি:</strong> <span id="uIdDisp" style="color:#065f46;font-weight:800;font-size:16px;">INSFYFS</span>
+              <span style="margin-left:10px;font-size:13px;">(মোট রেফারেল: <strong id="uRefCount">0</strong> জন)</span>
+            </div>
+            <button class="btn btn-primary btn-sm" onclick="copyReferralLink()">🔗 রেফারেল লিংক কপি করুন</button>
+          </div>
+
+          <div class="grid-3" style="margin-bottom:16px;">
+            <div class="stat-card">
+              <div class="stat-label">বর্তমান ওয়ালেট ব্যালেন্স</div>
+              <div class="stat-val">৳ <span id="uWalletBal">0</span></div>
+            </div>
+            <div class="stat-card gold">
+              <div class="stat-label">দৈনিক কমিশন হার (<span id="uRankLabel1">MO</span>)</div>
+              <div class="stat-val">৳ <span id="uDailyRate">50</span> / দিন</div>
+            </div>
+            <div class="stat-card blue">
+              <div class="stat-label">মাসিক স্যালারি (<span id="uRankLabel2">MO</span>)</div>
+              <div class="stat-val">৳ <span id="uMonthlySalary">2,000</span> / মাস</div>
+            </div>
+          </div>
+
+          <!-- Withdraw Wallet Form -->
+          <div class="payment-box">
+            <div style="font-weight:800;color:#065f46;margin-bottom:8px;">💸 ব্যালেন্স উইথড্র (বিকাশ / নগদ / রকেট)</div>
+            <form onsubmit="handleWithdrawSubmit(event)" class="grid-3">
+              <div>
+                <label class="form-label">মাধ্যম</label>
+                <select id="wdMethod" class="form-control">
+                  <option value="bKash">বিকাশ (bKash)</option>
+                  <option value="Nagad">নগদ (Nagad)</option>
+                  <option value="Rocket">রকেট (Rocket)</option>
+                </select>
+              </div>
+              <div>
+                <label class="form-label">একাউন্ট নাম্বার</label>
+                <input type="tel" id="wdAccount" class="form-control" placeholder="01XXXXXXXXX" required />
+              </div>
+              <div>
+                <label class="form-label">টাকার পরিমাণ (সর্বনিম্ন ১০০৳)</label>
+                <div style="display:flex;gap:6px;">
+                  <input type="number" id="wdAmount" class="form-control" min="100" placeholder="500" required />
+                  <button type="submit" class="btn btn-primary">উত্তোলন</button>
+                </div>
+              </div>
+            </form>
+            <div id="userWithdrawList" style="margin-top:10px;"></div>
+          </div>
+        </div>
+
+        <!-- Complete Salary & Commission Charts (MO, TO, BM, BC) -->
+        <div class="card">
+          <div class="section-title"><span>📊 পদবি ভিত্তিক দৈনিক কমিশন ও মাসিক স্যালারি চার্ট</span></div>
+          <div class="grid-3">
+            <!-- Chart 1: MO -->
+            <div class="chart-box">
+              <div class="chart-head">MO SALARY - COMMISSION</div>
+              <div class="chart-sub">JOIN: 50.00 TK | PER INVITATION: 100.00 TK</div>
+              <table class="chart-table">
+                <thead><tr><th>RANK</th><th>DAILY COMMISSION</th><th>MONTHLY SALARY (3 JOIN)</th></tr></thead>
+                <tbody id="moChartBody">
+                  <tr data-rank="MO"><td>MO</td><td>50 TK</td><td>2,000 TK</td></tr>
+                  <tr data-rank="1* MO"><td>1* MO</td><td>75 TK</td><td>2,500 TK</td></tr>
+                  <tr data-rank="2* MO"><td>2* MO</td><td>100 TK</td><td>3,000 TK</td></tr>
+                  <tr data-rank="3* MO"><td>3* MO</td><td>125 TK</td><td>3,500 TK</td></tr>
+                  <tr data-rank="4* MO"><td>4* MO</td><td>150 TK</td><td>4,000 TK</td></tr>
+                  <tr data-rank="5* MO"><td>5* MO</td><td>175 TK</td><td>5,000 TK</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <!-- Chart 2: TO -->
+            <div class="chart-box">
+              <div class="chart-head">TO SALARY - COMMISSION</div>
+              <div class="chart-sub">2 CLASS TRAINING / 4 HOURS DUTY</div>
+              <table class="chart-table">
+                <thead><tr><th>RANK</th><th>DAILY COMMISSION</th><th>MONTHLY SALARY</th></tr></thead>
+                <tbody id="toChartBody">
+                  <tr data-rank="TO"><td>TO</td><td>200 TK</td><td>10,000 TK</td></tr>
+                  <tr data-rank="1* TO"><td>1* TO</td><td>225 TK</td><td>11,000 TK</td></tr>
+                  <tr data-rank="2* TO"><td>2* TO</td><td>250 TK</td><td>12,000 TK</td></tr>
+                  <tr data-rank="3* TO"><td>3* TO</td><td>275 TK</td><td>13,000 TK</td></tr>
+                  <tr data-rank="4* TO"><td>4* TO</td><td>300 TK</td><td>14,000 TK</td></tr>
+                  <tr data-rank="5* TO"><td>5* TO</td><td>325 TK</td><td>15,000 TK</td></tr>
+                  <tr data-rank="6* TO"><td>6* TO</td><td>350 TK</td><td>16,000 TK</td></tr>
+                  <tr data-rank="7* TO"><td>7* TO</td><td>375 TK</td><td>17,000 TK</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <!-- Chart 3: BM & BC -->
+            <div class="chart-box">
+              <div class="chart-head">BM &amp; BC SALARY - COMMISSION</div>
+              <div class="chart-sub">HEAD OF TC / 4 HOURS DUTY</div>
+              <table class="chart-table">
+                <thead><tr><th>RANK</th><th>MONTHLY SALARY</th><th>DAILY COMMISSION</th></tr></thead>
+                <tbody id="bmChartBody">
+                  <tr data-rank="BM"><td>BM</td><td>25,000 TK</td><td>500 TK</td></tr>
+                  <tr data-rank="1* BM"><td>1* BM</td><td>30,000 TK</td><td>600 TK</td></tr>
+                  <tr data-rank="2* BM"><td>2* BM</td><td>35,000 TK</td><td>700 TK</td></tr>
+                  <tr data-rank="3* BM"><td>3* BM</td><td>40,000 TK</td><td>800 TK</td></tr>
+                  <tr data-rank="4* BM"><td>4* BM</td><td>45,000 TK</td><td>900 TK</td></tr>
+                  <tr data-rank="5* BM"><td>5* BM</td><td>50,000 TK</td><td>1,000 TK</td></tr>
+                  <tr data-rank="BC" class="bc-row"><td>BC</td><td>1,00,000 TK</td><td>2,000 TK</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 6: CUSTOMIZED ADMIN CONTROL CENTER -->
+    <section id="adminTab" class="tab-pane">
+      <!-- Shown when Admin logged out -->
+      <div id="adminLoggedOutBox" class="card" style="max-width:480px;margin:10px auto;border-top:4px solid #eab308;">
+        <div class="section-title"><span>🛡️ পরিচালক / এডমিন প্যানেল লগইন</span></div>
+        <p style="font-size:13.5px;color:#475569;margin-bottom:12px;">প্রতিষ্ঠানের দৈনিক আয়-ব্যয়, বই আপলোড, নোটিশ, ভিডিও বার্তা, পেমেন্ট নাম্বার এবং সদস্য ও উইথড্র নিয়ন্ত্রণের জন্য এডমিন আইডি ও পাসওয়ার্ড দিন।</p>
+        <div class="form-group">
+          <label class="form-label">এডমিন আইডি বা মোবাইল</label>
+          <input type="text" id="inlineAdminId" class="form-control" placeholder="01838446472 বা admin" />
+        </div>
+        <div class="form-group">
+          <label class="form-label">এডমিন পাসওয়ার্ড</label>
+          <input type="password" id="inlineAdminPass" class="form-control" placeholder="admin123" />
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <button class="btn btn-primary" style="flex:1;" onclick="loginAdminInline()">এডমিন প্রবেশ</button>
+          <button class="btn btn-gold" onclick="quickDemoAdmin()">⚡ এক ক্লিকে এডমিন লগইন</button>
+        </div>
+      </div>
+
+      <!-- Shown when Admin logged in -->
+      <div id="adminLoggedInBox" style="display:none;">
+        <div class="card">
+          <div class="section-title">
+            <span>🛡️ কাস্টমাইজড এডমিন কন্ট্রোল প্যানেল — INSAF IT &amp; Career</span>
+            <button class="btn btn-danger btn-sm" onclick="logoutAdmin()">এডমিন লগআউট</button>
+          </div>
+
+          <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px;">
+            <button class="btn btn-primary btn-sm" onclick="switchAdminSub('admLedger')">📊 দৈনিক আয়-ব্যয়</button>
+            <button class="btn btn-outline btn-sm" onclick="switchAdminSub('admMembers')">👥 সদস্য, ফি ও উইথড্র</button>
+            <button class="btn btn-outline btn-sm" onclick="switchAdminSub('admBooks')">📚 লাইব্রেরী বই আপলোড</button>
+            <button class="btn btn-outline btn-sm" onclick="switchAdminSub('admContent')">⚙️ নোটিশ, ভিডিও, গ্যালারী ও পেমেন্ট</button>
+          </div>
+
+          <!-- Admin Sub 1: Daily Income & Expense -->
+          <div id="admLedger" class="admin-subtab active">
+            <div class="grid-3" style="margin-bottom:14px;">
+              <div class="stat-card">
+                <div class="stat-label">মোট আয় (Total Income)</div>
+                <div class="stat-val">৳ <span id="admTotalInc">0</span></div>
+              </div>
+              <div class="stat-card red">
+                <div class="stat-label">মোট ব্যয় (Total Expense)</div>
+                <div class="stat-val">৳ <span id="admTotalExp">0</span></div>
+              </div>
+              <div class="stat-card gold">
+                <div class="stat-label">নিট স্থিতি (Net Balance)</div>
+                <div class="stat-val">৳ <span id="admNetBal">0</span></div>
+              </div>
+            </div>
+
+            <form onsubmit="addLedgerEntry(event)" class="payment-box">
+              <div style="font-weight:800;margin-bottom:8px;">➕ নতুন দৈনিক আয় বা ব্যয় যুক্ত করুন</div>
+              <div class="grid-3">
+                <div>
+                  <label class="form-label">ধরন</label>
+                  <select id="ledType" class="form-control">
+                    <option value="income">আয় (Income +)</option>
+                    <option value="expense">ব্যয় (Expense -)</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="form-label">বিবরণ</label>
+                  <input type="text" id="ledTitle" class="form-control" placeholder="যেমন: অফিস ভাড়া / কোর্স ফি" required />
+                </div>
+                <div>
+                  <label class="form-label">টাকার পরিমাণ (৳)</label>
+                  <div style="display:flex;gap:6px;">
+                    <input type="number" id="ledAmount" class="form-control" min="1" required />
+                    <button type="submit" class="btn btn-primary">যুক্ত করুন</button>
+                  </div>
+                </div>
+              </div>
+            </form>
+
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead><tr><th>তারিখ</th><th>বিবরণ</th><th>ধরন</th><th>পরিমাণ</th></tr></thead>
+                <tbody id="ledgerTableBody"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Admin Sub 2: Members, Fees & Withdrawals -->
+          <div id="admMembers" class="admin-subtab">
+            <h4 style="margin-bottom:8px;color:#065f46;">💸 উইথড্র রিকোয়েস্ট সমূহ</h4>
+            <div class="table-wrap" style="margin-bottom:16px;">
+              <table class="data-table">
+                <thead><tr><th>তারিখ</th><th>সদস্য</th><th>মাধ্যম ও নাম্বার</th><th>পরিমাণ</th><th>অবস্থা / একশন</th></tr></thead>
+                <tbody id="adminWithdrawTable"></tbody>
+              </table>
+            </div>
+
+            <h4 style="margin-bottom:8px;color:#065f46;">👥 নিবন্ধিত সদস্য তালিকা ও পদবি/ফি নিয়ন্ত্রণ</h4>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead><tr><th>আইডি ও নাম</th><th>মোবাইল</th><th>পেমেন্ট ও TrxID</th><th>পদবি (Rank)</th><th>ওয়ালেট</th><th>একশন</th></tr></thead>
+                <tbody id="adminMembersTable"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Admin Sub 3: Library Book Upload -->
+          <div id="admBooks" class="admin-subtab">
+            <form onsubmit="uploadNewBook(event)" class="payment-box">
+              <div style="font-weight:800;margin-bottom:8px;">📤 লাইব্রেরীতে নতুন বই আপলোড করুন</div>
+              <div class="grid-2">
+                <div class="form-group">
+                  <label class="form-label">বইয়ের নাম *</label>
+                  <input type="text" id="bookTitle" class="form-control" required />
+                </div>
+                <div class="form-group">
+                  <label class="form-label">লেখক / সংকলক *</label>
+                  <input type="text" id="bookAuthor" class="form-control" required />
+                </div>
+                <div class="form-group">
+                  <label class="form-label">ক্যাটাগরি</label>
+                  <input type="text" id="bookCat" class="form-control" value="আইটি ও ইসলামিক" />
+                </div>
+                <div class="form-group">
+                  <label class="form-label">বইয়ের সংক্ষিপ্ত সারমর্ম বা পাঠ্য *</label>
+                  <input type="text" id="bookContent" class="form-control" required />
+                </div>
+              </div>
+              <button type="submit" class="btn btn-primary">📚 লাইব্রেরীতে বই সংযুক্ত করুন</button>
+            </form>
+            <div id="adminBookList"></div>
+          </div>
+
+          <!-- Admin Sub 4: Customize Notices, Video, Gallery & Payment Numbers -->
+          <div id="admContent" class="admin-subtab">
+            <div class="grid-2">
+              <form onsubmit="saveCustomSettings(event)" class="payment-box">
+                <div style="font-weight:800;margin-bottom:8px;">⚙️ জরুরি নোটিশ, ভিডিও বার্তা ও পেমেন্ট নাম্বার</div>
+                <div class="form-group">
+                  <label class="form-label">জরুরি নোটিশ বার্তা</label>
+                  <input type="text" id="setNoticeInput" class="form-control" />
+                </div>
+                <div class="form-group">
+                  <label class="form-label">পরিচালকের অডিও/ভিডিও স্ক্রিপ্ট</label>
+                  <textarea id="setDirectorInput" class="form-control" rows="3"></textarea>
+                </div>
+                <div class="form-group">
+                  <label class="form-label">নগদ পার্সোনাল নাম্বার</label>
+                  <input type="text" id="setNagadInput" class="form-control" />
+                </div>
+                <div class="form-group">
+                  <label class="form-label">বিকাশ পার্সোনাল নাম্বার</label>
+                  <input type="text" id="setBkashInput" class="form-control" />
+                </div>
+                <button type="submit" class="btn btn-primary">💾 পরিবর্তন সেভ করুন</button>
+              </form>
+
+              <form onsubmit="uploadGalleryPhoto(event)" class="payment-box">
+                <div style="font-weight:800;margin-bottom:8px;">🖼️ ফটো গ্যালারীতে নতুন ছবি যুক্ত করুন</div>
+                <div class="form-group">
+                  <label class="form-label">ছবির শিরোনাম *</label>
+                  <input type="text" id="galTitle" class="form-control" placeholder="যেমন: কম্পিউটার ল্যাব ক্লাস" required />
+                </div>
+                <div class="form-group">
+                  <label class="form-label">ডিভাইস থেকে ছবি নির্বাচন করুন *</label>
+                  <input type="file" id="galFile" accept="image/*" class="form-control" required />
+                </div>
+                <button type="submit" class="btn btn-gold">📤 গ্যালারীতে আপলোড করুন</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- User Login Modal -->
+  <div id="userLoginModal" class="modal-backdrop no-print" onclick="if(event.target===this)closeModal('userLoginModal')">
+    <div class="modal-card">
+      <div class="section-title">
+        <span>👤 ইউজার / সদস্য লগইন</span>
+        <button class="btn btn-sm btn-outline" onclick="closeModal('userLoginModal')">✕</button>
+      </div>
+      <div class="form-group">
+        <label class="form-label">মোবাইল নাম্বার</label>
+        <input type="tel" id="modalUserPhone" class="form-control" placeholder="01711223344" />
+      </div>
+      <div class="form-group">
+        <label class="form-label">পাসওয়ার্ড</label>
+        <input type="password" id="modalUserPass" class="form-control" placeholder="123456" />
+      </div>
+      <button class="btn btn-primary" style="width:100%;margin-bottom:8px;" onclick="loginUserFromModal()">লগইন করুন</button>
+      <button class="btn btn-gold" style="width:100%;" onclick="quickDemoUser();closeModal('userLoginModal');">⚡ এক ক্লিকে ডেমো ইউজার লগইন</button>
+    </div>
+  </div>
+
+  <!-- Admin Login Modal -->
+  <div id="adminLoginModal" class="modal-backdrop no-print" onclick="if(event.target===this)closeModal('adminLoginModal')">
+    <div class="modal-card" style="border-top-color:#eab308;">
+      <div class="section-title">
+        <span>🛡️ এডমিন / পরিচালক লগইন</span>
+        <button class="btn btn-sm btn-outline" onclick="closeModal('adminLoginModal')">✕</button>
+      </div>
+      <div class="form-group">
+        <label class="form-label">এডমিন আইডি / মোবাইল</label>
+        <input type="text" id="modalAdminId" class="form-control" placeholder="01838446472" />
+      </div>
+      <div class="form-group">
+        <label class="form-label">এডমিন পাসওয়ার্ড</label>
+        <input type="password" id="modalAdminPass" class="form-control" placeholder="admin123" />
+      </div>
+      <button class="btn btn-primary" style="width:100%;margin-bottom:8px;" onclick="loginAdminFromModal()">এডমিন প্যানেলে প্রবেশ করুন</button>
+      <button class="btn btn-gold" style="width:100%;" onclick="quickDemoAdmin();closeModal('adminLoginModal');">⚡ এক ক্লিকে এডমিন প্রবেশ</button>
+    </div>
+  </div>
+
+  <!-- Printable Receipt Modal -->
+  <div id="receiptModal" class="modal-backdrop" onclick="if(event.target===this)closeModal('receiptModal')">
+    <div class="modal-card" style="max-width:520px;">
+      <div style="text-align:center;border-bottom:2px solid #065f46;padding-bottom:10px;margin-bottom:12px;">
+        <h3 style="color:#065f46;font-size:20px;">INSAF IT &amp; Career</h3>
+        <div style="font-size:12.5px;color:#475569;">আমিরাবাদ, লোহাগাড়া, চট্টগ্রাম | মোবাইল: 01838446472</div>
+        <div style="margin-top:4px;font-weight:800;color:#b45309;">অফিশিয়াল ভর্তি রসিদ ও মেম্বার আইডি কার্ড</div>
+      </div>
+      <div id="receiptBody" style="font-size:14px;line-height:1.7;"></div>
+      <div class="no-print" style="display:flex;gap:8px;margin-top:14px;">
+        <button class="btn btn-primary" style="flex:1;" onclick="window.print()">🖨️ রসিদ প্রিন্ট করুন</button>
+        <button class="btn btn-gold" style="flex:1;" onclick="closeModal('receiptModal');switchTab('userDashTab');">💼 ড্যাশবোর্ডে যান</button>
+        <button class="btn btn-outline" onclick="closeModal('receiptModal')">বন্ধ</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Book Reader Modal -->
+  <div id="bookModal" class="modal-backdrop no-print" onclick="if(event.target===this)closeModal('bookModal')">
+    <div class="modal-card" style="max-width:560px;">
+      <div class="section-title">
+        <span id="readerTitle">বই পাঠক</span>
+        <button class="btn btn-sm btn-outline" onclick="closeModal('bookModal')">✕</button>
+      </div>
+      <div id="readerMeta" style="font-size:12.5px;color:#64748b;margin-bottom:10px;"></div>
+      <div id="readerBody" style="font-size:14.5px;line-height:1.75;background:#f8fafc;padding:14px;border-radius:10px;border:1px solid #e2e8f0;"></div>
+    </div>
+  </div>
+
+  <footer class="no-print">
+    <div style="max-width:1180px;margin:0 auto;display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px;">
+      <div>
+        <strong style="color:#fde047;font-size:16px;">INSAF IT &amp; Career (ইনসাফ আইটি ইনস্টিটিউট)</strong>
+        <div>দক্ষ দুহাত তৈরি করি বেকার মুক্ত বাংলাদেশ গড়ি।</div>
+        <div>ঠিকানা: আমিরাবাদ, লোহাগাড়া, চট্টগ্রাম | হেল্পলাইন: 01838446472</div>
+      </div>
+      <div>
+        <div><strong>নগদ পার্সোনাল:</strong> 01838446472</div>
+        <div><strong>বিকাশ পার্সোনাল:</strong> 01978446472</div>
+        <div>© 2026 INSAF IT &amp; Career. সর্বস্বত্ব সংরক্ষিত।</div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const BN_DIGITS = {'০':'0','১':'1','২':'2','৩':'3','৪':'4','৫':'5','৬':'6','৭':'7','৮':'8','৯':'9'};
+    function normNum(s) {
+      return String(s || '').replace(/[০-৯]/g, d => BN_DIGITS[d]).trim();
+    }
+
+    const RANK_RATES = {
+      'MO': { daily: 50, monthly: 2000 },
+      '1* MO': { daily: 75, monthly: 2500 },
+      '2* MO': { daily: 100, monthly: 3000 },
+      '3* MO': { daily: 125, monthly: 3500 },
+      '4* MO': { daily: 150, monthly: 4000 },
+      '5* MO': { daily: 175, monthly: 5000 },
+      'TO': { daily: 200, monthly: 10000 },
+      '1* TO': { daily: 225, monthly: 11000 },
+      '2* TO': { daily: 250, monthly: 12000 },
+      '3* TO': { daily: 275, monthly: 13000 },
+      '4* TO': { daily: 300, monthly: 14000 },
+      '5* TO': { daily: 325, monthly: 15000 },
+      '6* TO': { daily: 350, monthly: 16000 },
+      '7* TO': { daily: 375, monthly: 17000 },
+      'BM': { daily: 500, monthly: 25000 },
+      '1* BM': { daily: 600, monthly: 30000 },
+      '2* BM': { daily: 700, monthly: 35000 },
+      '3* BM': { daily: 800, monthly: 40000 },
+      '4* BM': { daily: 900, monthly: 45000 },
+      '5* BM': { daily: 1000, monthly: 50000 },
+      'BC': { daily: 2000, monthly: 100000 }
+    };
+
+    const DEFAULT_STATE = {
+      settings: {
+        nagad: '01838446472',
+        bkash: '01978446472',
+        notice: 'নতুন ব্যাচে ভর্তি চলছে! ভর্তি ফি ১,০০০/- মাত্র (নগদ পার্সোনাল: 01838446472 | বিকাশ পার্সোনাল: 01978446472) এবং কোর্স ফি ৪,০০০/- টাকা।',
+        directorScript: 'আসসালামু আলাইকুম ওয়া রহমাতুল্লাহ। ইনসাফ আইটি এন্ড ক্যারিয়ার-এ আপনাকে স্বাগতম। আমাদের লক্ষ্য—দক্ষ দুহাত তৈরি করি বেকার মুক্ত বাংলাদেশ গড়ি। মাত্র ১,০০০ টাকা ভর্তি ফি দিয়ে আমাদের ৭টি আধুনিক প্রশিক্ষণ কোর্সে যুক্ত হয়ে আপনি নিজে স্বাবলম্বী হতে পারবেন এবং রেফারেল ও দায়িত্বশীলতার মাধ্যমে দৈনিক ও মাসিক সম্মানজনক আয় করতে পারবেন।'
+      },
+      courses: [
+        { id: 1, title: '১. বেসিক টু এডভান্স কম্পিউটার কোর্স', duration: '৩ মাস', fee: 4000, admFee: 1000, desc: 'MS Word, Excel, PowerPoint, বাংলা-ইংরেজি টাইপিং ও ইন্টারনেট ব্যবহার।' },
+        { id: 2, title: '২. গ্রাফিকস ডিজাইন এন্ড ফ্রিল্যান্সিং', duration: '৩ মাস', fee: 4000, admFee: 1000, desc: 'Adobe Photoshop, Illustrator, লোগো, ব্যানার ডিজাইন ও ফাইভার/আপওয়ার্ক।' },
+        { id: 3, title: '৩. ওয়েব ডিজাইন এন্ড ফ্রিল্যান্সিং', duration: '৩ মাস', fee: 4000, admFee: 1000, desc: 'HTML5, CSS3, JavaScript, Responsive ওয়েবসাইট তৈরি ও মার্কেটপ্লেস।' },
+        { id: 4, title: '৪. ডিজিটাল মার্কেটিং এন্ড ফ্রিল্যান্সিং', duration: '৩ মাস', fee: 4000, admFee: 1000, desc: 'Facebook Ads, SEO, YouTube Marketing ও সোশ্যাল মিডিয়া ব্র্যান্ডিং।' },
+        { id: 5, title: '৫. ডাটা এন্ট্রি এন্ড ফ্রিল্যান্সিং', duration: '২ মাস', fee: 4000, admFee: 1000, desc: 'Web Research, Lead Generation, Excel Data Processing ও রিমোট জব।' },
+        { id: 6, title: '৬. স্পোকেন ইংলিশ কোর্স', duration: '২ মাস', fee: 4000, admFee: 1000, desc: 'দৈনন্দিন ইংরেজি কথোপকথন, প্রেজেন্টেশন ও ক্লায়েন্ট কমিউনিকেশন।' },
+        { id: 7, title: '৭. সময় উপযোগী সকল কারিগরি প্রশিক্ষণ', duration: '৩ মাস', fee: 4000, admFee: 1000, desc: 'ভিডিও এডিটিং, ই-কমার্স বিজনেস ও আধুনিক আইটি স্কিল ডেভেলপমেন্ট।' }
+      ],
+      members: [
+        { id: 'INSFYFS', name: 'ইঞ্জিনিয়ার আমিরুল ওয়াহেদ', father: 'আবদুল ওয়াহেদ', mobile: '01838446472', pass: '123456', address: 'আমিরাবাদ, লোহাগাড়া, চট্টগ্রাম', age: 36, profession: 'পরিচালক ও প্রকৌশলী', course: '১. বেসিক টু এডভান্স কম্পিউটার কোর্স', rank: 'BC', wallet: 12500, refBy: 'FOUNDER', payMethod: 'Nagad', trxId: 'VERIFIED', coursePaid: true },
+        { id: 'INSF1002', name: 'মোহাম্মদ আবদুল্লাহ', father: 'হাজী আবদুর রহমান', mobile: '01711223344', pass: '123456', address: 'লোহাগাড়া, চট্টগ্রাম', age: 24, profession: 'ছাত্র', course: '২. গ্রাফিকস ডিজাইন এন্ড ফ্রিল্যান্সিং', rank: '1* MO', wallet: 850, refBy: 'INSFYFS', payMethod: 'bKash', trxId: '9K8M2N4P', coursePaid: false }
+      ],
+      books: [
+        { id: 1, title: 'কম্পিউটার অফিস অ্যাপ্লিকেশন গাইড', author: 'ইনসাফ আইটি প্রকাশনা', cat: 'কম্পিউটার প্রশিক্ষণ', content: 'অধ্যায় ১: কম্পিউটার পরিচিতি, হার্ডওয়্যার ও সফটওয়্যার। অধ্যায় ২: এমএস ওয়ার্ডে বাংলা ও ইংরেজি ডকুমেন্ট তৈরি। অধ্যায় ৩: এমএস এক্সেলে হিসাব-নিকাশ ও ফর্মুলা।' },
+        { id: 2, title: 'ফ্রিল্যান্সিং ও হালাল উপার্জন নির্দেশিকা', author: 'ইঞ্জিনিয়ার আমিরুল ওয়াহেদ', cat: 'ক্যারিয়ার ও ফ্রিল্যান্সিং', content: 'ইসলামিক নীতিমালা মেনে অনলাইন মার্কেটপ্লেসে দক্ষতা বিক্রি, ক্লায়েন্টের সাথে সততা এবং হালাল রিজিক অন্বেষণের পূর্ণাঙ্গ দিকনির্দেশনা।' },
+        { id: 3, title: 'তাগলীবে দ্বীন ও যুব সমাজের ভূমিকা', author: 'ইসলামিক স্টাডি সার্কেল', cat: 'ইসলামিক সাহিত্য', content: 'আদর্শ সমাজ বিনির্মাণে নৈতিকতা, আমানতদারিতা এবং কর্মমুখী শিক্ষার গুরুত্ব ও করণীয় বিষয়ক প্রবন্ধ সংকলন।' },
+        { id: 4, title: 'গ্রাফিকস ডিজাইন ও কালার থিওরি হ্যান্ডবুক', author: 'ইনসাফ ডিজাইন টিম', cat: 'গ্রাফিকস ডিজাইন', content: 'ফটোশপ ও ইলাস্ট্রেটরের শর্টকাট কী, প্রিন্ট মিডিয়া সাইজ এবং ব্র্যান্ড লোগো তৈরির নিয়মাবলি।' },
+        { id: 5, title: 'ডিজিটাল মার্কেটিং ও সোশ্যাল মিডিয়া স্ট্র্যাটেজি', author: 'ইনসাফ মার্কেটিং ল্যাব', cat: 'ডিজিটাল মার্কেটিং', content: 'ফেসবুক পেজ সেটআপ, টার্গেটেড অডিয়েন্স রিসার্চ এবং অর্গানিক মার্কেটিং কৌশল।' },
+        { id: 6, title: 'স্পোকেন ইংলিশ ডেইলি ভোকাবুলারি', author: 'ল্যাঙ্গুয়েজ ক্লাব', cat: 'স্পোকেন ইংলিশ', content: 'দৈনন্দিন জীবনে ব্যবহৃত ৫০০টি প্রয়োজনীয় ইংরেজি বাক্য ও উচ্চারণ অনুশীলন।' }
+      ],
+      gallery: [
+        { title: 'আধুনিক কম্পিউটার প্রশিক্ষণ ল্যাব', img: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 240'%3E%3Crect width='400' height='240' fill='%23064e3b'/%3E%3Crect x='30' y='30' width='340' height='180' rx='14' fill='%23022c22' stroke='%23eab308' stroke-width='3'/%3E%3Ctext x='200' y='115' text-anchor='middle' fill='%23fde047' font-family='sans-serif' font-size='20' font-weight='bold'%3EINSAF IT COMPUTER LAB%3C/text%3E%3Ctext x='200' y='145' text-anchor='middle' fill='%23ffffff' font-family='sans-serif' font-size='14'%3Eব্যবহারিক কম্পিউটার ও ফ্রিল্যান্সিং ল্যাব%3C/text%3E%3C/svg%3E" },
+        { title: 'দক্ষতা উন্নয়ন ও ক্যারিয়ার সেমিনার', img: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 240'%3E%3Crect width='400' height='240' fill='%231e3a8a'/%3E%3Crect x='30' y='30' width='340' height='180' rx='14' fill='%23172554' stroke='%23eab308' stroke-width='3'/%3E%3Ctext x='200' y='115' text-anchor='middle' fill='%23fde047' font-family='sans-serif' font-size='20' font-weight='bold'%3ECAREER &amp; SKILL SEMINAR%3C/text%3E%3Ctext x='200' y='145' text-anchor='middle' fill='%23ffffff' font-family='sans-serif' font-size='14'%3Eবেকারমুক্ত বাংলাদেশ গড়ার প্রত্যয়%3C/text%3E%3C/svg%3E" },
+        { title: 'সার্টিফিকেট ও সংবর্ধনা অনুষ্ঠান', img: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 240'%3E%3Crect width='400' height='240' fill='%2378350f'/%3E%3Crect x='30' y='30' width='340' height='180' rx='14' fill='%23451a03' stroke='%23eab308' stroke-width='3'/%3E%3Ctext x='200' y='115' text-anchor='middle' fill='%23fde047' font-family='sans-serif' font-size='20' font-weight='bold'%3ECERTIFICATE CEREMONY%3C/text%3E%3Ctext x='200' y='145' text-anchor='middle' fill='%23ffffff' font-family='sans-serif' font-size='14'%3Eপ্রশিক্ষণার্থীদের সনদপত্র বিতরণ%3C/text%3E%3C/svg%3E" }
+      ],
+      ledger: [
+        { date: '2026-12-15', title: 'ভর্তি ফি (মোহাম্মদ আবদুল্লাহ - bKash)', type: 'income', amount: 1000 },
+        { date: '2026-12-15', title: 'কম্পিউটার ল্যাব ইন্টারনেট ও বিদ্যুৎ বিল', type: 'expense', amount: 450 }
+      ],
+      withdrawals: []
+    };
+
+    let state = JSON.parse(localStorage.getItem('insaf_portal_v1') || 'null') || DEFAULT_STATE;
+    let currentUserMobile = localStorage.getItem('insaf_user_mobile') || null;
+    let isAdminLogged = localStorage.getItem('insaf_admin_logged') === 'true';
+
+    function saveState() {
+      localStorage.setItem('insaf_portal_v1', JSON.stringify(state));
+    }
+
+    function switchTab(tabId) {
+      document.querySelectorAll('.tab-pane').forEach(p => p.classList.remove('active'));
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      const pane = document.getElementById(tabId);
+      if (pane) pane.classList.add('active');
+      const btn = document.querySelector(`.tab-btn[data-tab="${tabId}"]`);
+      if (btn) btn.classList.add('active');
+      if (tabId === 'userDashTab') renderUserDashboard();
+      if (tabId === 'adminTab') renderAdminPanel();
+    }
+
+    function openModal(id) { document.getElementById(id).classList.add('open'); }
+    function closeModal(id) { document.getElementById(id).classList.remove('open'); }
+
+    function setLang(lang) {
+      document.getElementById('btnLangBn').classList.toggle('active', lang === 'bn');
+      document.getElementById('btnLangEn').classList.toggle('active', lang === 'en');
+      document.querySelectorAll('[data-bn]').forEach(el => {
+        el.textContent = el.getAttribute('data-' + lang);
+      });
+    }
+
+    function copyText(txt) {
+      navigator.clipboard?.writeText(txt);
+      alert('কপি করা হয়েছে: ' + txt);
+    }
+
+    function updateSessionUI() {
+      const ind = document.getElementById('sessionIndicator');
+      if (isAdminLogged) {
+        ind.textContent = '🛡️ সক্রিয়: এডমিন প্যানেল';
+      } else if (currentUserMobile) {
+        const u = state.members.find(m => m.mobile === currentUserMobile);
+        ind.textContent = u ? `👤 ${u.name} (${u.id})` : '';
+      } else {
+        ind.textContent = '';
+      }
+    }
+
+    /* Director Voiceover & Video */
+    function playDirectorMessage() {
+      const box = document.getElementById('directorVideoBox');
+      box.classList.add('open');
+      if ('speechSynthesis' in window) {
+        window.speechSynthesis.cancel();
+        const utter = new SpeechSynthesisUtterance(state.settings.directorScript);
+        utter.lang = 'bn-BD';
+        utter.rate = 0.95;
+        window.speechSynthesis.speak(utter);
+      }
+    }
+    function stopDirectorMessage() {
+      if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+      document.getElementById('directorVideoBox').classList.remove('open');
+    }
+
+    /* Courses & Admission */
+    function renderCourses() {
+      const sel = document.getElementById('admCourse');
+      const grid = document.getElementById('coursesGrid');
+      sel.innerHTML = state.courses.map(c => `<option value="${c.title}">${c.title} (কোর্স ফি: ৳${c.fee})</option>`).join('');
+      grid.innerHTML = state.courses.map(c => `
+        <div class="card" style="margin:0;display:flex;flex-direction:column;justify-content:space-between;border-top:4px solid #065f46;">
+          <div>
+            <h3 style="font-size:16.5px;color:#065f46;margin-bottom:6px;">${c.title}</h3>
+            <p style="font-size:13.5px;color:#475569;margin-bottom:10px;">${c.desc}</p>
+          </div>
+          <div>
+            <div style="font-size:13px;font-weight:700;background:#ecfdf5;padding:6px 10px;border-radius:8px;margin-bottom:8px;">
+              মেয়াদ: ${c.duration} | কোর্স ফি: ৳৪,০০০/- | ভর্তি ফি: ৳১,০০০/-
+            </div>
+            <button class="btn btn-primary" style="width:100%;" onclick="selectCourseForAdmission('${c.title}')">এই কোর্সে ভর্তি হন</button>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function selectCourseForAdmission(title) {
+      document.getElementById('admCourse').value = title;
+      switchTab('admissionTab');
+    }
+
+    function validateRefPreview() {
+      const refVal = document.getElementById('admRefId').value.trim().toUpperCase();
+      const msg = document.getElementById('refStatusMsg');
+      if (!refVal) { msg.textContent = ''; return; }
+      const found = state.members.find(m => m.id.toUpperCase() === refVal);
+      if (found) {
+        msg.style.color = '#166534';
+        msg.textContent = `✅ বৈধ রেফারার: ${found.name} (${found.id})`;
+      } else {
+        msg.style.color = '#dc2626';
+        msg.textContent = '❌ সঠিক রেফারেল আইডি দিন (যেমন: INSFYFS)';
+      }
+    }
+
+    function updatePayReceiverHint() {
+      const m = document.getElementById('admPayMethod').value;
+      const hint = document.getElementById('payReceiverHint');
+      if (m === 'bKash') {
+        hint.textContent = `👉 বিকাশ পার্সোনাল নাম্বার ${state.settings.bkash} -এ ১,০০০/- টাকা Send Money করে TrxID দিন।`;
+      } else {
+        hint.textContent = `👉 ${m} পার্সোনাল নাম্বার ${state.settings.nagad} -এ ১,০০০/- টাকা Send Money করে TrxID দিন।`;
+      }
+    }
+
+    function handleAdmissionSubmit(e) {
+      e.preventDefault();
+      const refId = document.getElementById('admRefId').value.trim().toUpperCase();
+      const referrer = state.members.find(m => m.id.toUpperCase() === refId);
+      if (!referrer) {
+        alert('দুঃখিত! বৈধ রেফারেল আইডি ছাড়া ভর্তি হওয়া যাবে না। (যেমন: INSFYFS)');
+        return;
+      }
+      const mobile = normNum(document.getElementById('admMobile').value);
+      if (state.members.some(m => m.mobile === mobile)) {
+        alert('এই মোবাইল নাম্বারটি ইতিমধ্যে নিবন্ধিত আছে! অনুগ্রহ করে ইউজার লগইন করুন।');
+        return;
+      }
+      const newId = 'INSF' + Math.floor(1000 + Math.random() * 9000);
+      const member = {
+        id: newId,
+        name: document.getElementById('admName').value.trim(),
+        father: document.getElementById('admFather').value.trim(),
+        mobile,
+        pass: normNum(document.getElementById('admPassword').value) || '123456',
+        address: document.getElementById('admAddress').value.trim(),
+        age: document.getElementById('admAge').value,
+        profession: document.getElementById('admProfession').value,
+        course: document.getElementById('admCourse').value,
+        rank: 'MO',
+        wallet: 50, // Joining bonus 50 TK
+        refBy: referrer.id,
+        payMethod: document.getElementById('admPayMethod').value,
+        senderNo: normNum(document.getElementById('admSenderNo').value),
+        trxId: document.getElementById('admTrxId').value.trim().toUpperCase(),
+        coursePaid: false
+      };
+
+      // Credit 100 TK invitation bonus to referrer
+      referrer.wallet += 100;
+      state.members.push(member);
+      state.ledger.unshift({
+        date: new Date().toISOString().slice(0, 10),
+        title: `ভর্তি ফি: ${member.name} (${member.id}) - ${member.payMethod} Trx: ${member.trxId}`,
+        type: 'income',
+        amount: 1000
+      });
+
+      currentUserMobile = member.mobile;
+      localStorage.setItem('insaf_user_mobile', currentUserMobile);
+      saveState();
+      updateSessionUI();
+
+      document.getElementById('receiptBody').innerHTML = `
+        <div><strong>মেম্বার আইডি:</strong> ${member.id}</div>
+        <div><strong>সদস্যের নাম:</strong> ${member.name}</div>
+        <div><strong>পিতার নাম:</strong> ${member.father}</div>
+        <div><strong>মোবাইল (লগইন আইডি):</strong> ${member.mobile}</div>
+        <div><strong>লগইন পাসওয়ার্ড:</strong> ${member.pass}</div>
+        <div><strong>কোর্স:</strong> ${member.course}</div>
+        <div><strong>রেফারার আইডি:</strong> ${member.refBy}</div>
+        <div><strong>ভর্তি ফি পরিশোধ:</strong> ১,০০০/- (${member.payMethod} | TrxID: ${member.trxId})</div>
+        <div><strong>কোর্স ফি:</strong> ৪,০০০/- (বাকি)</div>
+        <div><strong>জয়েনিং ওয়ালেট বোনাস:</strong> +৫০/- টাকা যুক্ত হয়েছে</div>
+      `;
+      openModal('receiptModal');
+      e.target.reset();
+    }
+
+    /* Library & Gallery */
+    function renderLibrary() {
+      const q = (document.getElementById('libSearch')?.value || '').toLowerCase();
+      const filtered = state.books.filter(b => b.title.toLowerCase().includes(q) || b.author.toLowerCase().includes(q) || b.cat.toLowerCase().includes(q));
+      document.getElementById('libCountBadge').textContent = state.books.length;
+      document.getElementById('libraryGrid').innerHTML = filtered.map(b => `
+        <div class="card" style="margin:0;display:flex;flex-direction:column;justify-content:space-between;border-left:4px solid #eab308;">
+          <div>
+            <span class="pill pill-green" style="margin-bottom:6px;">${b.cat}</span>
+            <h4 style="font-size:16px;color:#0f172a;margin-bottom:4px;">📖 ${b.title}</h4>
+            <div style="font-size:12.5px;color:#64748b;margin-bottom:8px;">লেখক: ${b.author}</div>
+          </div>
+          <button class="btn btn-primary btn-sm" onclick="openBookReader(${b.id})">বই পড়ুন</button>
+        </div>
+      `).join('');
+    }
+
+    function openBookReader(id) {
+      const b = state.books.find(x => x.id === id);
+      if (!b) return;
+      document.getElementById('readerTitle').textContent = b.title;
+      document.getElementById('readerMeta').textContent = `লেখক: ${b.author} | বিভাগ: ${b.cat}`;
+      document.getElementById('readerBody').textContent = b.content;
+      openModal('bookModal');
+    }
+
+    function renderGallery() {
+      document.getElementById('galleryGrid').innerHTML = state.gallery.map(g => `
+        <div class="card" style="margin:0;padding:10px;">
+          <img src="${g.img}" alt="${g.title}" class="gallery-img" />
+          <div style="font-weight:700;font-size:14px;margin-top:8px;color:#065f46;">${g.title}</div>
+        </div>
+      `).join('');
+    }
+
+    /* User Auth & Dashboard */
+    function performUserLogin(mobile, pass) {
+      const mNorm = normNum(mobile);
+      const pNorm = normNum(pass);
+      const user = state.members.find(m => m.mobile === mNorm && m.pass === pNorm);
+      if (!user) {
+        alert('ভুল মোবাইল নাম্বার বা পাসওয়ার্ড! ডেমো ইউজার: 01711223344 / পাসওয়ার্ড: 123456');
+        return false;
+      }
+      currentUserMobile = user.mobile;
+      localStorage.setItem('insaf_user_mobile', currentUserMobile);
+      updateSessionUI();
+      switchTab('userDashTab');
+      return true;
+    }
+
+    function loginUserInline() {
+      performUserLogin(document.getElementById('inlineUserPhone').value, document.getElementById('inlineUserPass').value);
+    }
+    function loginUserFromModal() {
+      if (performUserLogin(document.getElementById('modalUserPhone').value, document.getElementById('modalUserPass').value)) {
+        closeModal('userLoginModal');
+      }
+    }
+    function quickDemoUser() {
+      performUserLogin('01711223344', '123456');
+    }
+    function logoutUser() {
+      currentUserMobile = null;
+      localStorage.removeItem('insaf_user_mobile');
+      updateSessionUI();
+      renderUserDashboard();
+    }
+
+    function renderUserDashboard() {
+      const user = state.members.find(m => m.mobile === currentUserMobile);
+      document.getElementById('userLoggedOutBox').style.display = user ? 'none' : 'block';
+      document.getElementById('userLoggedInBox').style.display = user ? 'block' : 'none';
+      if (!user) return;
+
+      const rate = RANK_RATES[user.rank] || RANK_RATES['MO'];
+      const refs = state.members.filter(m => m.refBy === user.id);
+      document.getElementById('uNameDisp').textContent = user.name;
+      document.getElementById('uRankBadge').textContent = user.rank;
+      document.getElementById('uIdDisp').textContent = user.id;
+      document.getElementById('uRefCount').textContent = refs.length;
+      document.getElementById('uWalletBal').textContent = user.wallet.toLocaleString('en-IN');
+      document.getElementById('uRankLabel1').textContent = user.rank;
+      document.getElementById('uRankLabel2').textContent = user.rank;
+      document.getElementById('uDailyRate').textContent = rate.daily.toLocaleString('en-IN');
+      document.getElementById('uMonthlySalary').textContent = rate.monthly.toLocaleString('en-IN');
+
+      document.querySelectorAll('.chart-table tr').forEach(tr => {
+        tr.classList.toggle('active-rank', tr.getAttribute('data-rank') === user.rank);
+      });
+
+      const myWds = state.withdrawals.filter(w => w.memberId === user.id);
+      document.getElementById('userWithdrawList').innerHTML = myWds.length ? myWds.map(w => `
+        <div style="font-size:13px;padding:6px 8px;background:#fff;border-radius:6px;margin-top:4px;border:1px solid #e2e8f0;">
+          ${w.date} — <strong>৳${w.amount}</strong> (${w.method}: ${w.account}) — <span class="pill ${w.status==='Approved'?'pill-green':'pill-amber'}">${w.status}</span>
+        </div>
+      `).join('') : '';
+    }
+
+    function copyReferralLink() {
+      const user = state.members.find(m => m.mobile === currentUserMobile);
+      if (!user) return;
+      const url = `${window.location.origin}${window.location.pathname}?ref=${user.id}`;
+      copyText(url);
+    }
+
+    function handleWithdrawSubmit(e) {
+      e.preventDefault();
+      const user = state.members.find(m => m.mobile === currentUserMobile);
+      if (!user) return;
+      const amt = Number(document.getElementById('wdAmount').value);
+      if (amt < 100 || amt > user.wallet) {
+        alert('অপর্যাপ্ত ব্যালেন্স! আপনার ওয়ালেটে পর্যাপ্ত টাকা নেই।');
+        return;
+      }
+      user.wallet -= amt;
+      state.withdrawals.unshift({
+        id: Date.now(),
+        date: new Date().toISOString().slice(0, 10),
+        memberId: user.id,
+        memberName: user.name,
+        method: document.getElementById('wdMethod').value,
+        account: normNum(document.getElementById('wdAccount').value),
+        amount: amt,
+        status: 'Pending'
+      });
+      saveState();
+      renderUserDashboard();
+      alert('উইথড্র রিকোয়েস্ট সফলভাবে পাঠানো হয়েছে! এডমিন অনুমোদনের পর টাকা পৌঁছে যাবে।');
+      e.target.reset();
+    }
+
+    /* Admin Auth & Panel */
+    function performAdminLogin(id, pass) {
+      const iNorm = normNum(id).toLowerCase();
+      const pNorm = normNum(pass);
+      if ((iNorm === '01838446472' || iNorm === 'admin') && pNorm === 'admin123') {
+        isAdminLogged = true;
+        localStorage.setItem('insaf_admin_logged', 'true');
+        updateSessionUI();
+        switchTab('adminTab');
+        return true;
+      }
+      alert('ভুল এডমিন আইডি বা পাসওয়ার্ড! (আইডি: 01838446472 / পাসওয়ার্ড: admin123)');
+      return false;
+    }
+
+    function loginAdminInline() {
+      performAdminLogin(document.getElementById('inlineAdminId').value, document.getElementById('inlineAdminPass').value);
+    }
+    function loginAdminFromModal() {
+      if (performAdminLogin(document.getElementById('modalAdminId').value, document.getElementById('modalAdminPass').value)) {
+        closeModal('adminLoginModal');
+      }
+    }
+    function quickDemoAdmin() {
+      performAdminLogin('01838446472', 'admin123');
+    }
+    function logoutAdmin() {
+      isAdminLogged = false;
+      localStorage.removeItem('insaf_admin_logged');
+      updateSessionUI();
+      renderAdminPanel();
+    }
+
+    function switchAdminSub(subId) {
+      document.querySelectorAll('.admin-subtab').forEach(s => s.classList.remove('active'));
+      document.getElementById(subId).classList.add('active');
+    }
+
+    function renderAdminPanel() {
+      document.getElementById('adminLoggedOutBox').style.display = isAdminLogged ? 'none' : 'block';
+      document.getElementById('adminLoggedInBox').style.display = isAdminLogged ? 'block' : 'none';
+      if (!isAdminLogged) return;
+
+      let inc = 0, exp = 0;
+      state.ledger.forEach(l => l.type === 'income' ? inc += Number(l.amount) : exp += Number(l.amount));
+      document.getElementById('admTotalInc').textContent = inc.toLocaleString('en-IN');
+      document.getElementById('admTotalExp').textContent = exp.toLocaleString('en-IN');
+      document.getElementById('admNetBal').textContent = (inc - exp).toLocaleString('en-IN');
+
+      document.getElementById('ledgerTableBody').innerHTML = state.ledger.map(l => `
+        <tr>
+          <td>${l.date}</td>
+          <td>${l.title}</td>
+          <td><span class="pill ${l.type==='income'?'pill-green':'pill-red'}">${l.type==='income'?'আয়':'ব্যয়'}</span></td>
+          <td style="font-weight:700;">৳ ${Number(l.amount).toLocaleString('en-IN')}</td>
+        </tr>
+      `).join('');
+
+      document.getElementById('adminWithdrawTable').innerHTML = state.withdrawals.length ? state.withdrawals.map(w => `
+        <tr>
+          <td>${w.date}</td>
+          <td>${w.memberName} (${w.memberId})</td>
+          <td>${w.method}: ${w.account}</td>
+          <td><strong>৳${w.amount}</strong></td>
+          <td>${w.status === 'Pending' ? `<button class="btn btn-primary btn-sm" onclick="approveWithdraw(${w.id})">✅ অনুমোদন দিন</button>` : `<span class="pill pill-green">Approved</span>`}</td>
+        </tr>
+      `).join('') : '<tr><td colspan="5">কোনো উইথড্র রিকোয়েস্ট নেই।</td></tr>';
+
+      const ranks = Object.keys(RANK_RATES);
+      document.getElementById('adminMembersTable').innerHTML = state.members.map(m => `
+        <tr>
+          <td><strong>${m.id}</strong><br/>${m.name}</td>
+          <td>${m.mobile}</td>
+          <td>${m.payMethod} (${m.trxId})<br/><span class="pill ${m.coursePaid?'pill-green':'pill-amber'}">${m.coursePaid?'কোর্স ফি পরিশোধিত':'কোর্স ফি বাকি'}</span></td>
+          <td>
+            <select onchange="changeMemberRank('${m.id}', this.value)" class="form-control" style="padding:4px 6px;font-size:12.5px;">
+              ${ranks.map(r => `<option value="${r}" ${m.rank===r?'selected':''}>${r}</option>`).join('')}
+            </select>
+          </td>
+          <td>৳${m.wallet}</td>
+          <td>
+            ${!m.coursePaid ? `<button class="btn btn-gold btn-sm" onclick="collectCourseFee('${m.id}')">৳৪,০০০ নিন</button>` : '✅'}
+          </td>
+        </tr>
+      `).join('');
+
+      document.getElementById('setNoticeInput').value = state.settings.notice;
+      document.getElementById('setDirectorInput').value = state.settings.directorScript;
+      document.getElementById('setNagadInput').value = state.settings.nagad;
+      document.getElementById('setBkashInput').value = state.settings.bkash;
+    }
+
+    function addLedgerEntry(e) {
+      e.preventDefault();
+      state.ledger.unshift({
+        date: new Date().toISOString().slice(0, 10),
+        title: document.getElementById('ledTitle').value.trim(),
+        type: document.getElementById('ledType').value,
+        amount: Number(document.getElementById('ledAmount').value)
+      });
+      saveState();
+      renderAdminPanel();
+      e.target.reset();
+    }
+
+    function approveWithdraw(id) {
+      const w = state.withdrawals.find(x => x.id === id);
+      if (!w) return;
+      w.status = 'Approved';
+      state.ledger.unshift({
+        date: new Date().toISOString().slice(0, 10),
+        title: `সদস্য উইথড্র পেমেন্ট: ${w.memberName} (${w.method})`,
+        type: 'expense',
+        amount: w.amount
+      });
+      saveState();
+      renderAdminPanel();
+    }
+
+    function changeMemberRank(id, newRank) {
+      const m = state.members.find(x => x.id === id);
+      if (m) { m.rank = newRank; saveState(); }
+    }
+
+    function collectCourseFee(id) {
+      const m = state.members.find(x => x.id === id);
+      if (!m || m.coursePaid) return;
+      m.coursePaid = true;
+      state.ledger.unshift({
+        date: new Date().toISOString().slice(0, 10),
+        title: `কোর্স ফি আদায়: ${m.name} (${m.id})`,
+        type: 'income',
+        amount: 4000
+      });
+      saveState();
+      renderAdminPanel();
+    }
+
+    function uploadNewBook(e) {
+      e.preventDefault();
+      state.books.unshift({
+        id: Date.now(),
+        title: document.getElementById('bookTitle').value.trim(),
+        author: document.getElementById('bookAuthor').value.trim(),
+        cat: document.getElementById('bookCat').value.trim() || 'সাধারণ',
+        content: document.getElementById('bookContent').value.trim()
+      });
+      saveState();
+      renderLibrary();
+      alert('নতুন বই সফলভাবে লাইব্রেরীতে যুক্ত হয়েছে!');
+      e.target.reset();
+    }
+
+    function saveCustomSettings(e) {
+      e.preventDefault();
+      state.settings.notice = document.getElementById('setNoticeInput').value.trim();
+      state.settings.directorScript = document.getElementById('setDirectorInput').value.trim();
+      state.settings.nagad = document.getElementById('setNagadInput').value.trim();
+      state.settings.bkash = document.getElementById('setBkashInput').value.trim();
+      saveState();
+      applySettings();
+      alert('সেটিংস সফলভাবে আপডেট হয়েছে!');
+    }
+
+    function uploadGalleryPhoto(e) {
+      e.preventDefault();
+      const file = document.getElementById('galFile').files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function(ev) {
+        state.gallery.unshift({
+          title: document.getElementById('galTitle').value.trim(),
+          img: ev.target.result
+        });
+        saveState();
+        renderGallery();
+        alert('ছবিটি ফটো গ্যালারীতে যুক্ত হয়েছে!');
+        e.target.reset();
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function applySettings() {
+      document.getElementById('tickerText').textContent = state.settings.notice;
+      document.getElementById('directorSpeechScript').textContent = state.settings.directorScript;
+      document.getElementById('dispNagad').textContent = state.settings.nagad;
+      document.getElementById('dispBkash').textContent = state.settings.bkash;
+    }
+
+    // Initialize
+    (function init() {
+      applySettings();
+      renderCourses();
+      renderLibrary();
+      renderGallery();
+      updateSessionUI();
+      const params = new URLSearchParams(window.location.search);
+      const refParam = params.get('ref');
+      if (refParam) {
+        document.getElementById('admRefId').value = refParam.toUpperCase();
+        validateRefPreview();
+      }
+    })();
+  </script>
+</body>
+</html>
